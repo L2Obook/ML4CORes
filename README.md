@@ -1,5 +1,5 @@
 # Resourse of ML4CO
-### Optimization in the Era of AI [Lecture](https://web.mit.edu/1.041/www/lectures/L23-guest-lecture-Yining-Ma-2026sp.pdf).
+### Optimization in the Era of AI [MIT Lecture](https://web.mit.edu/1.041/www/lectures/L23-guest-lecture-Yining-Ma-2026sp.pdf).
 - End-to-end AI：Neural Combinatorial Optimization (NCO) [2015-]
 - AI + OR：Learning-Guided Optimization (LGO) [2015-]
 - LLM and Agentic AI: Model, Optimization, and Decision [2023-]
